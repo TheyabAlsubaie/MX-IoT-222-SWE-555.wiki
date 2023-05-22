@@ -12,3 +12,7 @@ This space is for documenting all aspects of this course project.
 ## [project sources code of packet tracer](https://github.com/TheyabAlsubaie/MX-IoT-222-SWE-555/tree/main/source_code_packetTracer)
 - The project's source code is extracted from the packet tracer file, to provide a faster way on working on the code without needing to run packet tracer environment
 - comments and code were refined to match the coding style requirements
+## Video Demonstration
+- Here is a link to a demonstration video of the SHSS project
+- It shows the features implemented and simple overview of the cloud dashboard
+- [Video demonstration](https://drive.google.com/file/d/14DaGzGQKY2_ZWGSgO9INpAMPnqHzJYm8/view?usp=drive_link) 
