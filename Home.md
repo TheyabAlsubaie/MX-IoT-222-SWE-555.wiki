@@ -11,4 +11,4 @@ This space is for documenting all aspects of this course project.
 - ensure enough spacing between methods
 ## [project sources code of packet tracer](https://github.com/TheyabAlsubaie/MX-IoT-222-SWE-555/tree/main/source_code_packetTracer)
 - The project's source code is extracted from the packet tracer file, to provide a faster way on working on the code without needing to run packet tracer environment
-- comments were refined to match coding style
+- comments and code were refined to match the coding style requirements
