@@ -16,3 +16,5 @@ This space is for documenting all aspects of this course project.
 - Here is a link to a demonstration video of the SHSS project
 - It shows the features implemented and simple overview of the cloud dashboard
 - [Video demonstration](https://drive.google.com/file/d/14DaGzGQKY2_ZWGSgO9INpAMPnqHzJYm8/view?usp=drive_link) 
+## Trello
+- Here are images representing trello's tasks execution [Pictures](https://kfupmedusa-my.sharepoint.com/:f:/g/personal/g202208820_kfupm_edu_sa/EoJt1S71qBJEkM4LLT7BBmYBwikGyNzALh8zaTCs7ovrxA?e=DPYa15)
