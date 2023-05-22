@@ -4,7 +4,7 @@ This space is for documenting all aspects of this course project.
 ## [SRS](https://github.com/TheyabAlsubaie/MX-IoT-222-SWE-555/tree/main/documentation/SRS)
 ## [SDS](https://github.com/TheyabAlsubaie/MX-IoT-222-SWE-555/tree/main/documentation/SDS)
 ## [UML Code (PlantUML) Diagrams](https://github.com/TheyabAlsubaie/MX-IoT-222-SWE-555/tree/main/documentation/diagrams)
-## [Coding Style]
+## Coding Style
 - use camel case for naming variables
 - ensure indentation follows python structure, wrong indentation will cause the code not to run
 - make good use of comments, write "#comment, " before the actual comment to distinguish your comments from the original packet tracer code comments 
